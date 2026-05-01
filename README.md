@@ -1,6 +1,6 @@
 # Skin Cancer Classification using LeNet & ResNet
 
-## 📌 Project Overview
+## Project Overview
 
 This project focuses on classifying skin cancer images using deep learning techniques. We implement and compare two convolutional neural network architectures:
 
@@ -11,11 +11,11 @@ The goal is to analyze how model complexity impacts classification accuracy on m
 
 ---
 
-## 📂 Dataset
+## Dataset
 
 We use the **HAM10000 ("Human Against Machine with 10000 training images") dataset**:
 
-👉 https://www.kaggle.com/datasets/kmader/skin-cancer-mnist-ham10000
+https://www.kaggle.com/datasets/kmader/skin-cancer-mnist-ham10000
 
 This dataset contains dermatoscopic images of different types of skin lesions.
 
@@ -41,7 +41,7 @@ This dataset contains dermatoscopic images of different types of skin lesions.
 
 ---
 
-## ⚙️ Requirements
+## Requirements
 
 Install dependencies:
 
@@ -57,7 +57,7 @@ pip install numpy pandas matplotlib tensorflow keras scikit-learn opencv-python 
 
 ---
 
-## 🚀 How to Run
+## How to Run
 
 1. Clone the repository:
 
@@ -78,15 +78,15 @@ pip install numpy pandas matplotlib tensorflow keras scikit-learn opencv-python 
 
 ---
 
-## 🧠 Models Used
+## Models Used
 
-### 🔹 LeNet
+### LeNet
 
 * Simple CNN architecture
 * Faster training
 * Used as a baseline model
 
-### 🔹 ResNet
+### ResNet
 
 * Deep residual network
 * Handles vanishing gradient problem
@@ -94,7 +94,7 @@ pip install numpy pandas matplotlib tensorflow keras scikit-learn opencv-python 
 
 ---
 
-## 📊 Results
+## Results
 
 * Confusion Matrix generated for **LeNet model**
 * Confusion Matrix generated for **ResNet model**
@@ -103,7 +103,7 @@ These matrices evaluate classification performance by showing correct prediction
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```id="c1z9qx"
 ├── Main_lenet_&_Resnet_DL.ipynb
@@ -113,7 +113,7 @@ These matrices evaluate classification performance by showing correct prediction
 
 ---
 
-## 🤝 Contributors
+## Contributors
 
 * Venkata Sampath Yelchuri
 * Dibya Gyawali
@@ -121,6 +121,6 @@ These matrices evaluate classification performance by showing correct prediction
 
 ---
 
-## 📜 License
+## License
 
 This project is for educational purposes only.
